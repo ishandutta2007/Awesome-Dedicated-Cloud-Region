@@ -1,0 +1,2 @@
+# Awesome-Dedicated-Cloud-Region
+
