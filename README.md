@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Dedicated Region Cloud@Customer](https://oracle.com)**  
-
-  Complete, self-contained Oracle Cloud Infrastructure (OCI) region deployed inside a customer's datacenter, delivering over 100 OCI public cloud services and Autonomous Database with full physical data residency.
-
-
-
-- **[AWS Outposts](https://amazon.com)**  
-
-  Fully managed AWS-designed hardware racks and servers installed on-premises that extend native AWS services, APIs, EC2 instances, EBS/S3 storage, and EKS to local datacenters.
-
-
-
-- **[Microsoft Azure Stack Hub / Azure Local](https://microsoft.com)**  
-
-  Hybrid and disconnected cloud platform enabling organizations to run Azure IaaS and PaaS services inside sovereign or air-gapped datacenters using familiar Azure Resource Manager APIs.
-
-
-
-- **[Google Distributed Cloud Hosted (Air-Gapped)](https://google.com)**  
-
-  Fully isolated, software-and-hardware cloud infrastructure solution bringing Google Cloud compute, Kubernetes (GKE), databases, and AI services into air-gapped sovereign environments.
-
-
-
-- **[HPE GreenLake](https://hpe.com)**  
-
-  Edge-to-cloud platform delivering a pay-per-use, managed private cloud experience on dedicated on-premises hardware with unified control-plane management.
-
-
-
-- **[IBM Cloud Satellite](https://ibm.com)**  
-
-  Distributed cloud solution that deploys and manages consistent IBM Cloud services, Red Hat OpenShift clusters, and security policies across on-premises datacenters and edge locations.
-
-
-
-- **[Dell APEX Cloud Platforms](https://dell.com)**  
-
-  Turnkey, engineered cloud infrastructure stacks integrating compute, software-defined storage, and automated lifecycle management for dedicated on-premises cloud regions.
-
-
-
-- **[VMware Cloud Foundation (Broadcom)](https://vmware.com)**  
-
-  Enterprise private cloud platform combining vSphere compute virtualization, vSAN storage, NSX software-defined networking, and Aria automation into a unified datacenter cloud stack.
-
-
-
-- **[Equinix Metal](https://equinix.com)**  
-
-  Automated, single-tenant Bare-Metal-as-a-Service (BMaaS) platform enabling API-driven deployment of dedicated physical servers and private interconnects across global IBX colocation datacenters.
-
-
-
-- **[Rackspace Hosted Private Cloud](https://rackspace.com)**  
-
-  Managed single-tenant private cloud environments built on OpenStack, VMware, or bare-metal infrastructure with dedicated compliance and 24/7 operational engineering.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle Dedicated Region Cloud@Customer](https://oracle.com)** | Complete, self-contained Oracle Cloud Infrastructure (OCI) region deployed inside a customer's datacenter, delivering over 100 OCI public cloud services and Autonomous Database with full physical data residency. | ~$1,000,000/year minimum consumption commitment (5-year term; OCI public list rates apply) | No free tier or trial for Dedicated Region hardware; standard OCI public cloud offers Always Free + 30-day $300 trial. |
+| **[AWS Outposts](https://amazon.com)** | Fully managed AWS-designed hardware racks and servers installed on-premises that extend native AWS services, APIs, EC2 instances, EBS/S3 storage, and EKS to local datacenters. | ~$300+/month (1U server, 3-year term) or ~$3,000+/month (42U rack capacity) | No free tier or self-service trial; enterprise PoC funding/grants available via AWS MAP & partners. |
+| **[Microsoft Azure Stack Hub / Azure Local](https://microsoft.com)** | Hybrid and disconnected cloud platform enabling organizations to run Azure IaaS and PaaS services inside sovereign or air-gapped datacenters using familiar Azure Resource Manager APIs. | $10/physical core/month (Azure Local L1); $20.10/core/month (L2) | 60-day free trial for Azure Local host service fee; free single-node Azure Stack Hub Development Kit (ASDK) for evaluation. |
+| **[Google Distributed Cloud Hosted (Air-Gapped)](https://google.com)** | Fully isolated, software-and-hardware cloud infrastructure solution bringing Google Cloud compute, Kubernetes (GKE), databases, and AI services into air-gapped sovereign environments. | $35/vCPU/month (connected baseline; 96 vCPU/site minimum, 3–5 year term) | No free tier or trial for physical GDC hardware; general GCP $300 new-customer credit does not apply to GDC nodes. |
+| **[HPE GreenLake](https://hpe.com)** | Edge-to-cloud platform delivering a pay-per-use, managed private cloud experience on dedicated on-premises hardware with unified control-plane management. | Custom consumption-based quote (varies by compute/storage/workload; 90-day deferred payment financing available) | HPE GreenLake Test Drive (limited-time free hands-on sandbox); 90-day evaluation licenses for select modules (e.g., Aruba Central). |
+| **[IBM Cloud Satellite](https://ibm.com)** | Distributed cloud solution that deploys and manages consistent IBM Cloud services, Red Hat OpenShift clusters, and security policies across on-premises datacenters and edge locations. | $0.09–$0.11/hour per location (~$65–$79/month) + $0.11/hour per connector (plus underlying infra) | No always-free tier for Satellite; IBM Cloud Pay-As-You-Go offers $200 credit for 30 days + 40+ always-free foundational services. |
+| **[Dell APEX Cloud Platforms](https://dell.com)** | Turnkey, engineered cloud infrastructure stacks integrating compute, software-defined storage, and automated lifecycle management for dedicated on-premises cloud regions. | ~$5,000+/month (entry-level 3-year commitment; ~$100,000 baseline contract value) | No self-service free trial; tailored Proof of Concept (PoC) and guided lab environments available via Dell sales. |
+| **[VMware Cloud Foundation (Broadcom)](https://vmware.com)** | Enterprise private cloud platform combining vSphere compute virtualization, vSAN storage, NSX software-defined networking, and Aria automation into a unified datacenter cloud stack. | $350–$400/core/year list price ($158–$315/core/year negotiated; 16-core/CPU minimum) | 90-day "Try & Buy" enterprise trial via Broadcom Support Portal (requires Support Site ID); free cloud-based VMware Hands-on Labs (HOL). |
+| **[Equinix Metal](https://equinix.com)** | Automated, single-tenant Bare-Metal-as-a-Service (BMaaS) platform enabling API-driven deployment of dedicated physical servers and private interconnects across global IBX colocation datacenters. | Historically ~$0.40–$0.50/hour (Note: service sunset on June 30, 2026) | No permanent free tier; historically offered promotional trial credits via partner/sales programs (now discontinued). |
+| **[Rackspace Hosted Private Cloud](https://rackspace.com)** | Managed single-tenant private cloud environments built on OpenStack, VMware, or bare-metal infrastructure with dedicated compliance and 24/7 operational engineering. | $0.020/hour (OpenStack Flex) or $148.84/month minimum (Managed Infrastructure) | 14-day free trial for OpenStack Business tiers; enterprise private cloud PoC available via sales engineering. |
 
 
 
